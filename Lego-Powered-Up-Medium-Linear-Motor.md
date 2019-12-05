@@ -5,7 +5,7 @@ Item# [88008](https://www.lego.com/en-us/product/medium-linear-motor-88008)
 * Type: 38
 * Modes: n
 * Speed: 115200
-### Mode 0: Color
+### Mode 0: 
 * Raw values: n to n
 ### Mode 1:
 * Raw values: n to n
