@@ -10,5 +10,16 @@ Item# [88007](https://www.lego.com/en-us/product/color-distance-sensor-88007)
 * SI name: IDX
 * SI range: 
 ### Mode 1:
-### Mode 1:
-### Mode 1:
+* Raw values: n to n
+### Mode 2:
+* Raw values: n to n
+### Mode 3:
+* Raw values: n to n
+### Mode 4:
+* Raw values: n to n
+### Mode 5:
+* Raw values: n to n
+### Mode 6:
+* Raw values: n to n
+### Mode 7:
+* Raw values: n to n
