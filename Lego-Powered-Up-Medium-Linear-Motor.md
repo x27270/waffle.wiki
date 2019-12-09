@@ -5,8 +5,6 @@ Item# [88008](https://www.lego.com/en-us/product/medium-linear-motor-88008)
 * Type: 38
 * Modes: 4 (3 visible)
 * Speed: 115200
-* unknown 4th cmd message: 0x5F with payload (hex) 00 00 00 10 00 00 00 10
-## Modes:
 ### Mode 0: POWER
 * Raw values: -100 to 100
 * SI name: PCT
@@ -35,5 +33,6 @@ Item# [88008](https://www.lego.com/en-us/product/medium-linear-motor-88008)
 * 5x 16-bit int, 6 digits, no decimal
 * 5th info byte, hex payload: 0x0, 0x0
 * notes:
-## Notes:
+### Observations:
+* There's what seems to be an unknown 4th master parameter message (0x5F with hex payload of 00 00 00 10 00 00 00 10) right after SPEED message
 * After last info byte for mode 0, there's a 0x88, 0x6, 0x6, 0x0, 0x77 message before the ACK is sent by the device
