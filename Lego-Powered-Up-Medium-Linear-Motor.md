@@ -6,7 +6,7 @@ Item# [88008](https://www.lego.com/en-us/product/medium-linear-motor-88008)
 * Modes: 4 (3 visible)
 * Speed: 115200
 * unknown 4th cmd message: 0x5F with payload (hex) 00 00 00 10 00 00 00 10
-##Modes:
+## Modes:
 ### Mode 0: POWER
 * Raw values: -100 to 100
 * SI name: PCT
