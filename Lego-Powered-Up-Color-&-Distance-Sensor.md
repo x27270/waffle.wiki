@@ -5,7 +5,6 @@ Item# [88007](https://www.lego.com/en-us/product/color-distance-sensor-88007)
 * Type: 37
 * Modes: 8
 * Speed: 115200
-* There seems to exist a 4th parameter with header 0x5F and hex bytes 00 00 00 10 00 00 00 10
 ### Mode 0: Color
 * Raw values: 0 to 10
 * SI name: IDX
@@ -63,5 +62,6 @@ Item# [88007](https://www.lego.com/en-us/product/color-distance-sensor-88007)
 * Fifth data byte data: 0x0004
 * notes:
 ### Observations:
-* There is a message that looks like it's a 6th info message for mode 0, but it's timing (arriving at the start of a transmission) makes me think it's something else
+* There is a message that looks like it's a 6th info message for mode 0. It repeatably precedes the ACK byte. It's 0x88 06 4F 00 3E.
+* There seems to exist a 4th device-level parameter with header 0x5F and hex bytes 00 00 00 10 00 00 00 10
 * There are three "hidden" modes in this sensor - "debug," "calib," and "spec 1." For each, the info byte number is the standard number, but with 0x20 added to it. For example, the format info byte number is 0xA0 instead of 0x80.
