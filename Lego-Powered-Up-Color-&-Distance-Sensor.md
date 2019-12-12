@@ -64,4 +64,5 @@ Item# [88007](https://www.lego.com/en-us/product/color-distance-sensor-88007)
 ### Observations:
 * There is a message that looks like it's a 6th info message for mode 0. It repeatably precedes the ACK byte. It's 0x88 06 4F 00 3E.
 * There seems to exist a 4th device-level parameter with header 0x5F and hex bytes 00 00 00 10 00 00 00 10
-* There are three "hidden" modes in this sensor - "debug," "calib," and "spec 1." For each, the info byte number is the standard number, but with 0x20 added to it. For example, the format info byte number is 0xA0 instead of 0x80.
+* There are three "hidden" modes in this sensor - "debug," "calib," and "spec 1." For each, the info byte number follows standard numbering, but with 0x20 added to it. For example, the format info byte number is 0xA0 instead of 0x80.
+* Data messages with headers ending 000 should be mode 0, but appear to show PROX (mode 1) as the first byte followed by COUNT (mode 2) padded to the length of 2^3 (8).
