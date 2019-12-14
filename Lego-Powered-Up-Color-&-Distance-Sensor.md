@@ -60,7 +60,7 @@ Item# [88007](https://www.lego.com/en-us/product/color-distance-sensor-88007)
 * SI range: 0 to 65535
 * Format: 16 bit int, 5 digits, 0 decimals
 * Fifth data byte data: 0x0004
-* notes:
+* notes: I am not aware of what this mode does.
 ### Observations:
 * There is a message that looks like it's a 6th info message for mode 0. It repeatably precedes the ACK byte. It's 0x88 06 4F 00 3E.
 * There seems to exist a 4th device-level parameter with header 0x5F and hex bytes 00 00 00 10 00 00 00 10
