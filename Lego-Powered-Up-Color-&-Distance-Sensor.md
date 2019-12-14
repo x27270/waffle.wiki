@@ -18,14 +18,14 @@ Item# [88007](https://www.lego.com/en-us/product/color-distance-sensor-88007)
 * SI range: 0 to 10
 * Format: 8 bit int, 3 digits, 0 decimals
 * Fifth data byte data: 0x5000
-* notes:
+* notes: Range appears to be about 0.25" to 7" in fair, indoor lighting for lighter objects. Range 1" to 3" for non-reflective black objects with a value of 5 being the lowest achievable value. 
 ### Mode 2: COUNT
 * Raw values: 0 to 100
 * SI name: CNT
 * SI range:  0 to 100
 * Format: 32 bit int, 4 digits, 0 decimals
 * Fifth data byte data: 0x0800
-* notes: although raw value range is from 0 to 100, I observed that you can exceed 100 and the counter continues reliably
+* notes: Although raw value range is from 0 to 100, I observed that you can exceed 100 and the counter continues reliably. The device emits green while in this mode, and the count seems to be incremented only when something enters the field of view of the sensor. Range appears to be about 1.5"
 ### Mode 3: REFLT
 * Raw values: 0 to 100
 * SI name: PCT
