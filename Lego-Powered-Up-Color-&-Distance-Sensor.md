@@ -68,3 +68,4 @@ Item# [88007](https://www.lego.com/en-us/product/color-distance-sensor-88007)
 * Data messages with headers ending 000 should be mode 0, but appear to show PROX (mode 1) as the first byte followed by COUNT (mode 2) padded to the length of 2^3 (8).
 * I have been able to get this port characterized and in operational mode 3.7 seconds from reset
 * Sending a header 0x44 with a payload of 0xEFEFEF and a valid checksum will reset this sensor for some reason
+* I'm starting to think that mode 0 is more of a catch-all for a given sensor.
