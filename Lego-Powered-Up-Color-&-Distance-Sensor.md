@@ -11,35 +11,35 @@ Item# [88007](https://www.lego.com/en-us/product/color-distance-sensor-88007)
 * SI range: 0 to 10
 * Format: 8 bit int, 3 digits, 0 decimals
 * Fifth data byte data: 0xC400
-* notes:
+* notes: This mode does not appear to exist as specified. Placing the sensor in this mode gives a payload of mode 1 data followed by mode 2 data. The difference between those two modes is the LED color; white is WHITE for this mode, while modes 1 and 2 show green. Any count increment in this mode is also visible in mode 2.
 ### Mode 1: PROX
 * Raw values: 0 to 10
 * SI name: DIS
 * SI range: 0 to 10
 * Format: 8 bit int, 3 digits, 0 decimals
 * Fifth data byte data: 0x5000
-* notes: Range appears to be about 0.25" to 7" in fair, indoor lighting for lighter objects. Range 1" to 3" for non-reflective black objects with a value of 5 being the lowest achievable value. 
+* notes: Range appears to be about 0.25" to 7" in fair, indoor lighting for lighter objects. Range 1" to 3" for non-reflective black objects with a value of 5 being the lowest achievable value. LED lens emits GREEN in this mode. 
 ### Mode 2: COUNT
 * Raw values: 0 to 100
 * SI name: CNT
 * SI range:  0 to 100
 * Format: 32 bit int, 4 digits, 0 decimals
 * Fifth data byte data: 0x0800
-* notes: Although raw value range is from 0 to 100, I observed that you can exceed 100 and the counter continues reliably. The device emits green while in this mode, and the count seems to be incremented only when something enters the field of view of the sensor. Range appears to be about 1.5"
+* notes: Although raw value range is from 0 to 100, I observed that you can exceed 100 and the counter continues reliably. The device emits GREEN while in this mode, and the count seems to be incremented only when something enters the field of view of the sensor. Range appears to be about 1.5." The count is maintained while the sensor is on even if modes are switched to. Count is not incremented while in other modes except for mode 0.
 ### Mode 3: REFLT
 * Raw values: 0 to 100
 * SI name: PCT
 * SI range: 0 to 100
 * Format: 8 bit int, 3 digits, 0 decimals
 * Fifth data byte data: 0x1000
-* notes:
+* notes: Although I don't have a solid test to put to this mode, it does appear to increase in value with the amount of light reflected back at it. The LED lens emits RED in this mode.
 ### Mode 4: AMBI
 * Raw values: 0 to 100
 * SI name: PCT
 * SI range: 0 to 100
 * Format: 8 bit int, 3 digits, 0 decimals
 * Fifth data byte data: 0x1000
-* notes:
+* notes: LED lens emits BLUE in this mode. As you might expect, the more light directed into the sensor, the higher the value. I couldn't get to 100 though, even with an flashlight pointing directly into the device.
 ### Mode 5: COL O
 * Raw values: 0 to 10
 * SI name: IDX
