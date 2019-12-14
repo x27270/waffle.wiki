@@ -46,14 +46,14 @@ Item# [88007](https://www.lego.com/en-us/product/color-distance-sensor-88007)
 * SI range: 0 to 10
 * Format: 8 bit int, 3 digits, 0 decimals
 * Fifth data byte data: 0x0004
-* notes:
+* notes: The default data sent by the sensor in this mode is a single byte, 0xFF, which is outside the 0 to 10 range. By default, the LED lens is off. I'm assuming this mode is for making the LED lens emit certain colors of light. I tried sending single bytes and three-byte messages to the sensor to no avail, so I'm not yet sure what data needs to be sent to make something happen. There might be brightness values associated with the color so it'd be 2 bytes, but this is untested.
 ### Mode 6: RGB I
 * Raw values: 0 to 1023
 * SI name: RAW
 * SI range: 0 to 1023
 * Format: 3x 16 bit int, 5 digits, 0 decimals
 * Fifth data byte data: 0x1000
-* notes:
+* notes: This mode seems to perform exactly as advertised, outputting red, green, and blue 16-bit integer values based on the color detected by the device.
 ### Mode 7: IR Tx
 * Raw values: 0 to 65535
 * SI name: N/A
@@ -67,3 +67,4 @@ Item# [88007](https://www.lego.com/en-us/product/color-distance-sensor-88007)
 * There are three "hidden" modes in this sensor - "debug," "calib," and "spec 1." For each, the info byte number follows standard numbering, but with 0x20 added to it. For example, the format info byte number is 0xA0 instead of 0x80.
 * Data messages with headers ending 000 should be mode 0, but appear to show PROX (mode 1) as the first byte followed by COUNT (mode 2) padded to the length of 2^3 (8).
 * I have been able to get this port characterized and in operational mode 3.7 seconds from reset
+* Sending a header 0x44 with a payload of 0xEFEFEF and a valid checksum will reset this sensor for some reason
