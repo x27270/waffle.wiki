@@ -11,7 +11,7 @@ Item# [88008](https://www.lego.com/en-us/product/medium-linear-motor-88008)
 * SI range: -100 to 100
 * 8 bit int, 4 digits, no decimal
 * 5th info byte, hex payload: 0x0, 0x50
-* notes:
+* notes: This displays a data mode of 0 (last three bytes in header are 000), but it's showing 1 byte of speed (mode 1) and then 4 bytes of position (mode 2).
 ### Mode 1: SPEED
 * Raw values: -100 to 100
 * SI name: PCT
@@ -32,8 +32,7 @@ Item# [88008](https://www.lego.com/en-us/product/medium-linear-motor-88008)
 * SI range: -100 to 100
 * 5x 16-bit int, 6 digits, no decimal
 * 5th info byte, hex payload: 0x0, 0x0
-* notes:
+* notes: In this mode, there is a unique, long data structure that is supposedly used in manufacturing tests. Without sending any data to the sensor in this mode, it defaults to a speed byte followed by what appears to be a direction-of-rotation byte, 0x00 for clockwise and 0xFF for counterclockwise (when viewed from the front of the motor)
 ### Observations:
 * There's what seems to be an unknown 4th master parameter message (0x5F with hex payload of 00 00 00 10 00 00 00 10) right after SPEED message
 * After last info byte for mode 0, there's a 0x88, 0x6, 0x6, 0x0, 0x77 message before the ACK is sent by the device
-* The sensor, right after promotion, displays a data mode of 0 (last three bytes in header are 000), but it's showing 1 byte of speed (mode 1) and then 4 bytes of position (mode 2).
