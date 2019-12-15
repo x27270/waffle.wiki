@@ -25,7 +25,7 @@ Item# [88007](https://www.lego.com/en-us/product/color-distance-sensor-88007)
 * SI range:  0 to 100
 * Format: 32 bit int, 4 digits, 0 decimals
 * Fifth data byte data: 0x0800
-* notes: Although raw value range is from 0 to 100, I observed that you can exceed 100 and the counter continues reliably. The device emits GREEN while in this mode, and the count seems to be incremented only when something enters the field of view of the sensor. Range appears to be about 1.5." The count is maintained while the sensor is on even if modes are switched to. Count is not incremented while in other modes except for mode 0.
+* notes: Although raw value range is from 0 to 100, I observed that you can exceed 100 and the counter continues reliably up to 35,620 (it could probably go higher but this is untested). The device emits GREEN while in this mode, and the count seems to be incremented only when something enters the field of view of the sensor, even if it is left there for some time. Range appears to be about 1.5." The count is maintained while the sensor is on even if modes are switched to. Count is not incremented while in other modes except for mode 0.
 ### Mode 3: REFLT
 * Raw values: 0 to 100
 * SI name: PCT
