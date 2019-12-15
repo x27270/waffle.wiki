@@ -25,7 +25,7 @@ Item# [88008](https://www.lego.com/en-us/product/medium-linear-motor-88008)
 * SI range: -360 to 360
 * 32 bit int, 6 digits, no decimal
 * 5th info byte, hex payload: 0x8, 0x0
-* notes: although raw has a specified range of 0 to 360, it will continue counting degree of rotation beyond this - I have not tested the bounds of the actual raw values.
+* notes: although raw has a specified range of 0 to 360, it will continue counting degree of rotation beyond this - I have not tested the bounds of the actual raw values, but so far I have tested to over 12,000,000 degrees. Based on this, I would say that the theoretical max value is probably the real maximum value, so the bounds are likely −2,147,483,648 and 2,147,483,647
 ### Mode 3: TEST
 * Raw values: -100 to 100
 * SI name: TST
